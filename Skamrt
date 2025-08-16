@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surveilans KAMRT</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(#e8f9f3, #d0f0e3);
+            text-align: center;
+            padding: 20px;
+        }
+        img.logo {
+            max-width: 120px;
+            margin: 20px auto;
+        }
+        h1 {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        a.btn {
+            display: block;
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 10px auto;
+            max-width: 300px;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: 0.2s;
+        }
+        a.btn:hover {
+            background: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="logo-kemenkes.png" alt="Logo Kemenkes" class="logo">
+    <h1>Surveilans KAMRT 2025</h1>
+
+    <a href="https://forms.gle/xxxxxxxxx" target="_blank" class="btn">Survei Rumah 1</a>
+    <a href="https://forms.gle/yyyyyyyyy" target="_blank" class="btn">Survei Rumah 2</a>
+    <a href="https://forms.gle/zzzzzzzzz" target="_blank" class="btn">Survei Rumah 3</a>
+
+</body>
+</html>
